@@ -1,0 +1,6 @@
+{
+  "name":"designer-v1","version":"1.0.0","description":"DESIGNER v1 WAN frontend for local ComfyUI","main":"main.js","author":"Tomáš Fuksa","license":"UNLICENSED",
+  "scripts":{"start":"electron .","dist:win":"electron-builder --win nsis --x64"},
+  "devDependencies":{"electron":"^39.2.6","electron-builder":"^26.0.12"},
+  "build":{"appId":"cz.tomasfuksa.designer.v1","productName":"DESIGNER v1","asar":true,"files":["main.js","index.html","package.json"],"win":{"target":[{"target":"nsis","arch":["x64"]}],"artifactName":"DESIGNER-v1-Setup-${version}.${ext}"},"nsis":{"oneClick":false,"allowToChangeInstallationDirectory":true,"createDesktopShortcut":true,"createStartMenuShortcut":true,"shortcutName":"DESIGNER v1"}}
+}
